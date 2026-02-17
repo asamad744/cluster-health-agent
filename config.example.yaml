@@ -1,0 +1,21 @@
+# Cluster Health Agent - Example Configuration
+# Copy to config.yaml and customize. Env vars override YAML values.
+
+clusters:
+  kubernetes:
+    enabled: true
+    # kubeconfig path (default: ~/.kube/config)
+    # kubeconfig: ~/.kube/config
+  database:
+    enabled: true
+    # URL set via DATABASE_URL env var
+  cloud:
+    enabled: true
+    # AWS region set via AWS_REGION env var
+    # ECS cluster set via ECS_CLUSTER env var
+
+# Severity threshold for alerts: info | warning | critical
+severity_threshold: warning
+
+# Execute remediation actions (default: false - suggest only)
+execute_remediation: false
